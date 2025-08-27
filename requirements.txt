@@ -1,0 +1,4 @@
+Django>=4.2,<5.0
+gunicorn
+djangorestframework
+psycopg2-binary   # remove this if you’re not using PostgreSQL
